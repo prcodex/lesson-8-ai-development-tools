@@ -1,0 +1,143 @@
+# Lesson 8: AI Development Tools Integration
+# Dependências para integração GitHub Copilot + Cursor + VSCode + SageMaker + Bedrock
+
+# Core AWS Services
+boto3>=1.34.0                    # AWS SDK para Python
+sagemaker>=2.200.0               # SageMaker Python SDK
+botocore>=1.34.0                 # Core AWS functionality
+
+# AI and ML Libraries
+anthropic>=0.18.0                # Claude API (backup)
+openai>=1.12.0                   # OpenAI API (backup)
+transformers>=4.35.0             # Hugging Face transformers
+torch>=2.1.0                     # PyTorch
+numpy>=1.24.0                    # Numerical computing
+pandas>=2.0.0                    # Data manipulation
+
+# Development Tools
+jupyter>=1.0.0                   # Jupyter notebooks
+ipykernel>=6.25.0                # Jupyter kernel
+notebook>=7.0.0                  # Jupyter notebook server
+jupyterlab>=4.0.0                # JupyterLab interface
+
+# VSCode and Extensions
+code-server>=4.20.0              # VSCode server
+vscode-python>=2023.20.0         # Python extension
+vscode-jupyter>=2023.10.0        # Jupyter extension
+vscode-git>=1.0.0                # Git extension
+
+# GitHub Integration
+PyGithub>=1.59.0                 # GitHub API
+gitpython>=3.1.40                # Git operations
+github-webhook>=1.0.0            # GitHub webhooks
+
+# Cursor Integration
+cursor-api>=0.1.0                # Cursor API (if available)
+websockets>=12.0                 # WebSocket connections
+aiohttp>=3.9.0                   # Async HTTP
+
+# Bedrock Integration
+bedrock-python-sdk>=0.1.0        # Bedrock SDK (if available)
+langchain>=0.1.0                 # LangChain for AI apps
+langchain-community>=0.0.10      # LangChain community
+
+# Monitoring and Logging
+cloudwatch-logs>=0.1.0           # CloudWatch integration
+prometheus-client>=0.19.0        # Metrics collection
+structlog>=23.2.0                # Structured logging
+
+# Development Utilities
+python-dotenv>=1.0.0             # Environment variables
+pyyaml>=6.0                      # YAML configuration
+requests>=2.31.0                 # HTTP requests
+click>=8.1.0                     # CLI framework
+rich>=13.7.0                     # Rich text and beautiful formatting
+
+# Testing and Development
+pytest>=7.4.0                    # Testing framework
+pytest-asyncio>=0.21.0           # Async testing
+black>=23.0.0                    # Code formatting
+flake8>=6.0.0                    # Linting
+mypy>=1.7.0                      # Type checking
+
+# Data Processing
+pypdf>=4.0.0                     # PDF processing
+tiktoken>=0.5.0                  # Token counting
+lancedb>=0.4.0                   # Vector database
+chromadb>=0.4.0                  # Vector database alternative
+
+# Web Interface
+gradio>=4.0.0                    # Web UI
+fastapi>=0.104.0                 # API framework
+uvicorn>=0.24.0                  # ASGI server
+streamlit>=1.28.0                # Streamlit apps
+
+# Security
+cryptography>=41.0.0             # Encryption
+keyring>=24.0.0                  # Secure credential storage
+python-jose>=3.3.0               # JWT handling
+
+# Performance
+redis>=5.0.0                     # Caching
+celery>=5.3.0                    # Task queue
+gunicorn>=21.2.0                 # WSGI server
+
+# Documentation
+sphinx>=7.1.0                    # Documentation generation
+sphinx-rtd-theme>=1.3.0          # Read the Docs theme
+mkdocs>=1.5.0                    # Markdown documentation
+mkdocs-material>=9.4.0           # Material theme
+
+# Container and Deployment
+docker>=6.1.0                    # Docker integration
+kubernetes>=28.1.0               # K8s integration
+helm>=3.13.0                     # Helm charts
+
+# Data Visualization
+matplotlib>=3.7.0                # Plotting
+seaborn>=0.12.0                  # Statistical plots
+plotly>=5.17.0                   # Interactive plots
+bokeh>=3.3.0                     # Interactive visualization
+
+# Machine Learning
+scikit-learn>=1.3.0              # Machine learning
+xgboost>=2.0.0                   # Gradient boosting
+lightgbm>=4.1.0                  # Gradient boosting
+catboost>=1.2.0                  # Gradient boosting
+
+# Deep Learning
+tensorflow>=2.15.0               # TensorFlow
+keras>=2.15.0                    # Keras
+pytorch-lightning>=2.1.0         # PyTorch Lightning
+
+# Natural Language Processing
+spacy>=3.7.0                     # NLP library
+nltk>=3.8.0                      # Natural language toolkit
+textblob>=0.17.0                 # Text processing
+
+# Computer Vision
+opencv-python>=4.8.0             # Computer vision
+pillow>=10.1.0                   # Image processing
+scikit-image>=0.22.0             # Image processing
+
+# Time Series
+prophet>=1.1.4                   # Time series forecasting
+statsmodels>=0.14.0              # Statistical models
+arch>=6.2.0                      # ARCH models
+
+# Geospatial
+geopandas>=0.14.0                # Geospatial data
+folium>=0.15.0                   # Interactive maps
+shapely>=2.0.0                   # Geometric objects
+
+# Financial
+yfinance>=0.2.0                  # Yahoo Finance
+alpha-vantage>=2.3.0             # Alpha Vantage API
+quantlib>=1.32                   # Quantitative finance
+
+# Utilities
+tqdm>=4.66.0                     # Progress bars
+colorama>=0.4.6                  # Colored terminal output
+tabulate>=0.9.0                  # Table formatting
+python-dateutil>=2.8.0           # Date utilities
+pytz>=2023.3                     # Timezone handling
